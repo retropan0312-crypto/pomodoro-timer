@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>番茄钟</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 窗口拖动区域 -->
+  <div class="titlebar" id="titlebar">
+    <span class="title-text">🍅 番茄钟</span>
+    <div class="window-controls">
+      <button class="win-btn win-min" id="minBtn">─</button>
+      <button class="win-btn win-close" id="closeBtn">✕</button>
+    </div>
+  </div>
+
+  <div class="container">
+    <!-- 模式切换 -->
+    <div class="mode-tabs">
+      <button class="mode-btn active" data-mode="focus">专注</button>
+      <button class="mode-btn" data-mode="shortBreak">短休息</button>
+      <button class="mode-btn" data-mode="longBreak">长休息</button>
+    </div>
+
+    <!-- 倒计时 -->
+    <div class="timer-wrapper">
+      <svg class="progress-ring" viewBox="0 0 220 220">
+        <circle class="progress-bg" cx="110" cy="110" r="100" />
+        <circle class="progress-bar" cx="110" cy="110" r="100" />
+      </svg>
+      <div class="timer-display">
+        <span id="timer">25:00</span>
+      </div>
+      <div class="session-label" id="sessionLabel">专注时间</div>
+    </div>
+
+    <!-- 控制按钮 -->
+    <div class="controls">
+      <button class="ctrl-btn primary" id="startBtn">开始</button>
+      <button class="ctrl-btn" id="resetBtn">重置</button>
+    </div>
+
+    <!-- 番茄计数 -->
+    <div class="stats">
+      <span id="pomodoroCount">🍅 0</span>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
